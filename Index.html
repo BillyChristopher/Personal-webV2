@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Biodata</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="StylingGpt.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">MyProfile</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hobby">Hobby</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO / HOME -->
+<section id="home" class="home">
+    <h1 class="typing">Halo, Saya Billy Christopher👋</h1>
+    <img src="4.jpg" class="profile-img">
+    <p>Welcome to my personal website</p>
+</section>
+
+<!-- MUSIC PLAYER -->
+
+<div class="Music-container">
+
+    <button id="Tombol-music">▶ Play</button>
+    
+<div class="slider-container">
+    <!-- Progress bar -->
+    <input type="range" id="progress" value="0">
+
+    <!-- Volume -->
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+</div>
+
+
+<!-- Waktu -->
+    <span id="time">0:00</span>
+
+</div>
+
+<audio id="Music" loop>
+    <source src="Gpt.mp3" type="audio/mp3">
+
+</audio>
+
+<!-- MUSIC PLAYER END -->
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <div class="card">💻 Web Developer</div>
+        <div class="card">🎓 Mahasiswa Poltek SSN</div>
+        <div class="card">🎓 Fakultas Cyber Security engineer</div>
+        <div class="card">📍 Indonesia</div>
+    </div>
+
+    <h3>My Skills</h3>
+    <div class="skill">
+        <p>HTML</p><div class="bar"><span style="width:90%"></span></div>
+        <p>Gray Hat CyberSecurity</p><div class="bar"><span style="width:98%"></span></div>
+        <p>CSS</p><div class="bar"><span style="width:80%"></span></div>
+        <p>JavaScript</p><div class="bar"><span style="width:70%"></span></div>
+    </div>
+</section>
+
+<!-- HOBBY -->
+<section id="hobby" class="hobby">
+    <h2>My Hobby</h2>
+    <div class="gallery">
+        <img src="4.jpg">
+        <img src="4.jpg">
+        <img src="4.jpg">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Nama">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Pesan"></textarea>
+        <button>Kirim</button>
+    </form>
+</section>
+
+<footer>© 2026 My Biodata Website</footer>
+
+<script src="Gpt.js"></script>
+</body>
+</html>
